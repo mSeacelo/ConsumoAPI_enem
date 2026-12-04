@@ -33,7 +33,6 @@ Para executar:
 
 - A API retorna no máximo **50 questões por requisição**. Como uma prova tem cerca de 180 questões, o programa busca por páginas (`limit=50` e `offset` crescente) até acabarem.
 - A API tem falhas: paginação inconsistente, algumas questões ausentes e classificação de disciplina incorreta em alguns casos. O programa filtra pelo número da questão (136 a 180 são Matemática), remove duplicatas e busca as faltantes individualmente.
-- Não há filtro por assunto nem busca por palavra-chave.
 
 ## Autores
 
