@@ -6,7 +6,9 @@ O trabalho foi feito para ajudar os professores do cursinho **Rumo à Universida
 
 > **Protótipo.** Este projeto é apenas uma prova de conceito e **não tem teor de uso imediato**: ainda não está pronto para ser usado pelos professores no dia a dia.
 
-## Como usar
+## Como usar Terminal e Interface Web
+
+### Terminal
 
 Requisito: Java 17 ou superior. As questões aparecem no console, e as imagens (figuras e alternativas em imagem) aparecem como links: copie e abra no navegador.
 
@@ -16,6 +18,16 @@ Para executar:
 
 1. Abra a pasta do projeto na IDE (IntelliJ IDEA, por exemplo) e aguarde o Maven baixar as dependências.
 2. Abra `src/main/java/EnemApiClient.java` e execute o método `main`.
+
+### Interface Web
+
+1. Abra `src/main/java/EnemServer.java` e execute o método `main`.
+2. Acesse `http://localhost:8080` no navegador.
+3. Escolha a edição da prova e clique em **Carregar questões**.
+4. Use o campo de palavra-chave para filtrar as questões e a opção **Mostrar gabarito** quando precisar.
+
+
+
 
 ## Limitações
 
