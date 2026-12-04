@@ -47,7 +47,7 @@ public class EnemApiClient {
         }
     }
 
-    private static void buscarPorPaginas(int ano, Map<Integer, JsonNode> destino) throws Exception {
+    static void buscarPorPaginas(int ano, Map<Integer, JsonNode> destino) throws Exception {
         int offset = 0;
 
         while (true) {
@@ -76,7 +76,7 @@ public class EnemApiClient {
         }
     }
 
-    private static void buscarFaltantes(int ano, Map<Integer, JsonNode> destino) throws Exception {
+     static void buscarFaltantes(int ano, Map<Integer, JsonNode> destino) throws Exception {
         for (int i = MAT_INICIO; i <= MAT_FIM; i++) {
             if (destino.containsKey(i)) continue;
 
